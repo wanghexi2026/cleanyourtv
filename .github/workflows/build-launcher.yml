@@ -15,6 +15,7 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
-        with:
-          name: launcher-apk
-          path: launcher/app/build/outputs/apk/debug/*.apk
+  with:
+    name: launcher-apk
+    path: launcher/**/*.apk
+    if-no-files-found: error
